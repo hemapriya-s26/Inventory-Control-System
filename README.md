@@ -1,6 +1,6 @@
 # Intern Details
 
-**Intern Name:** Hemapriya S
+**Intern Name:** HEMAPRIYA S
 
 **Intern ID:** CIS719
 
