@@ -86,7 +86,7 @@ InventoryControlSystem/
 │   └── report.png
 │
 ├── README.md
-└── .gitignore
+
 ```
 
 ## ⚙️ Installation and Setup
